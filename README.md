@@ -123,6 +123,8 @@ community-vote/
 The application uses two main tables:
 - `pitches`: Stores pitch information (id, name, title, description, video_link, vote_count)
 - `pitch_votes`: Tracks individual votes (pitch_id, voter_session_id)
+Plus an admin table
+- `app_settings`: Config for the application, including toggling visibility
 
 ## 🤝 Contributing
 
